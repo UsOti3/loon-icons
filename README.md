@@ -1,6 +1,6 @@
 # Loon Apple Squircle Icons
 
-24 bespoke Apple-style skeuomorphic squircle icons (`512×512` transparent RGBA PNG) designed for Loon iOS policy groups, including dedicated `Grok` and gleaming `💎` crystal purity seals for `美·纯净` / `日·纯净` / `新·纯净`.
+25 bespoke Apple-style skeuomorphic squircle icons (`512×512` transparent RGBA PNG) designed for Loon iOS policy groups, including dedicated `Grok` and gleaming `💎` crystal purity seals for `美·纯净` / `日·纯净` / `新·纯净`.
 
 ![Preview](./preview.png)
 
@@ -38,3 +38,4 @@ https://www.nsloon.com/openloon/import?iconset=https://raw.githubusercontent.com
 | 杂 | `other.png` | `https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/other.png` |
 | all-nodes 订阅 | `all-nodes.png` | `https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/all-nodes.png` |
 | 本地节点 (Tailscale) | `local-nodes.png` | `https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/local-nodes.png` |
+| 苹果推送 (APNs) | `apns.png` | `https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/apns.png` |

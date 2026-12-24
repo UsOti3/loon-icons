@@ -1,6 +1,6 @@
 {
   "name": "Loon Apple Squircle",
-  "description": "24 Apple-style skeuomorphic squircle icons (512x512 RGBA PNG) for Loon policy groups, subscriptions, and local nodes.",
+  "description": "25 Apple-style skeuomorphic squircle icons (512x512 RGBA PNG) for Loon policy groups, APNs, subscriptions, and local nodes.",
   "icons": [
     {
       "name": "超级智能 (super-ai)",
@@ -97,6 +97,10 @@
     {
       "name": "本地节点 (Tailscale) (local-nodes)",
       "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/local-nodes.png"
+    },
+    {
+      "name": "苹果推送 (apns)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/apns.png"
     }
   ]
 }
