@@ -1,0 +1,90 @@
+{
+  "name": "Loon Apple Squircle",
+  "description": "21 Apple-style skeuomorphic squircle icons (512x512 RGBA PNG) for Loon policy groups, including 💎 Purity badges.",
+  "icons": [
+    {
+      "name": "超级智能 (super-ai)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/super-ai.png"
+    },
+    {
+      "name": "油管视频 (youtube)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/youtube.png"
+    },
+    {
+      "name": "谷歌服务 (google)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/google.png"
+    },
+    {
+      "name": "电报消息 (telegram)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/telegram.png"
+    },
+    {
+      "name": "海外抖音 (tiktok-global)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/tiktok-global.png"
+    },
+    {
+      "name": "大陆抖音 (douyin-cn)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/douyin-cn.png"
+    },
+    {
+      "name": "苹果服务 (apple)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/apple.png"
+    },
+    {
+      "name": "微信消息 (wechat)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/wechat.png"
+    },
+    {
+      "name": "微博服务 (weibo)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/weibo.png"
+    },
+    {
+      "name": "大陆网址 (cn-direct)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/cn-direct.png"
+    },
+    {
+      "name": "兜底策略 (final-fallback)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/final-fallback.png"
+    },
+    {
+      "name": "美·纯净 (us-pure)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/us-pure.png"
+    },
+    {
+      "name": "日·纯净 (jp-pure)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/jp-pure.png"
+    },
+    {
+      "name": "新·纯净 (sg-pure)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/sg-pure.png"
+    },
+    {
+      "name": "美 (us)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/us.png"
+    },
+    {
+      "name": "日 (jp)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/jp.png"
+    },
+    {
+      "name": "新 (sg)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/sg.png"
+    },
+    {
+      "name": "台 (tw)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/tw.png"
+    },
+    {
+      "name": "港 (hk)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/hk.png"
+    },
+    {
+      "name": "韩 (kr)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/kr.png"
+    },
+    {
+      "name": "杂 (other)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/other.png"
+    }
+  ]
+}
