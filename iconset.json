@@ -1,6 +1,6 @@
 {
   "name": "Loon Apple Squircle",
-  "description": "22 Apple-style skeuomorphic squircle icons (512x512 RGBA PNG) for Loon policy groups, including Grok and 💎 Purity badges.",
+  "description": "24 Apple-style skeuomorphic squircle icons (512x512 RGBA PNG) for Loon policy groups, subscriptions, and local nodes.",
   "icons": [
     {
       "name": "超级智能 (super-ai)",
@@ -89,6 +89,14 @@
     {
       "name": "杂 (other)",
       "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/other.png"
+    },
+    {
+      "name": "all-nodes 订阅 (all-nodes)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/all-nodes.png"
+    },
+    {
+      "name": "本地节点 (Tailscale) (local-nodes)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/local-nodes.png"
     }
   ]
 }
