@@ -1,10 +1,14 @@
 {
   "name": "Loon Apple Squircle",
-  "description": "21 Apple-style skeuomorphic squircle icons (512x512 RGBA PNG) for Loon policy groups, including 💎 Purity badges.",
+  "description": "22 Apple-style skeuomorphic squircle icons (512x512 RGBA PNG) for Loon policy groups, including Grok and 💎 Purity badges.",
   "icons": [
     {
       "name": "超级智能 (super-ai)",
       "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/super-ai.png"
+    },
+    {
+      "name": "Grok (grok)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/grok.png"
     },
     {
       "name": "油管视频 (youtube)",
