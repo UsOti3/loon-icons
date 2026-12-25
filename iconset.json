@@ -1,6 +1,6 @@
 {
   "name": "Loon Apple Squircle",
-  "description": "25 Apple-style skeuomorphic squircle icons (512x512 RGBA PNG) for Loon policy groups, APNs, subscriptions, and local nodes.",
+  "description": "26 Apple-style skeuomorphic squircle icons (512x512 RGBA PNG) for Loon policy groups, APNs, subscriptions, and local nodes.",
   "icons": [
     {
       "name": "超级智能 (super-ai)",
@@ -9,6 +9,10 @@
     {
       "name": "Grok (grok)",
       "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/grok.png"
+    },
+    {
+      "name": "Gemini (gemini)",
+      "url": "https://raw.githubusercontent.com/UsOti3/loon-icons/main/icons/gemini.png"
     },
     {
       "name": "油管视频 (youtube)",
